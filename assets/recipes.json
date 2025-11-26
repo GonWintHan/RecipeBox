@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "title": "Pancakes",
+    "category": "Breakfast",
+    "cookTime": "20 min",
+    "difficulty": "Easy",
+    "imageUrl": "https://www.marthastewart.com/thmb/Vgb9cQSlegZz5fcoSbkkqyHPmHY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/338185-basic-pancakes-09-00b18f8418fd4e52bb2050173d083d04.jpg",
+    "ingredients": "Flour, milk, eggs, sugar, butter, baking powder, salt",
+    "steps": "1. Mix dry ingredients in a bowl.\n2. Add milk and eggs, whisk until smooth.\n3. Heat pan with a little butter.\n4. Pour batter and cook until bubbles form.\n5. Flip and cook the other side.\n6. Serve with syrup or fruit.",
+    "isFavorite": false
+  },
+  {
+    "id": 2,
+    "title": "Pad Thai",
+    "category": "Lunch",
+    "cookTime": "25 min",
+    "difficulty": "Medium",
+    "imageUrl": "https://www.seriouseats.com/thmb/gLZ3ZlKXVTGpgspZvvS8Afnw2TA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/20250214-SEA-PadThai-AmandaSuarez-hero-4251c730d61a40ba935f2d43153d6862.jpg",
+    "ingredients": "Rice noodles, shrimp or chicken, egg, bean sprouts, tofu, garlic, peanuts, lime, Pad Thai sauce",
+    "steps": "1. Soak noodles.\n2. Stir-fry garlic with tofu.\n3. Add shrimp or chicken.\n4. Add egg.\n5. Toss noodles with sauce.\n6. Add bean sprouts.\n7. Serve with peanuts.",
+    "isFavorite": false
+  },
+  {
+    "id": 3,
+    "title": "Green Curry with Chicken",
+    "category": "Dinner",
+    "cookTime": "35 min",
+    "difficulty": "Medium",
+    "imageUrl": "https://hot-thai-kitchen.com/wp-content/uploads/2022/04/Green-curry-chicken-sq-2.jpg",
+    "ingredients": "Chicken, green curry paste, coconut milk, eggplant, bamboo shoots, basil, fish sauce, sugar",
+    "steps": "1. Fry curry paste.\n2. Add coconut milk.\n3. Add chicken.\n4. Add vegetables.\n5. Season.\n6. Add basil.\n7. Serve with rice.",
+    "isFavorite": false
+  },
+  {
+    "id": 4,
+    "title": "Mango Sticky Rice",
+    "category": "Dessert",
+    "cookTime": "40 min",
+    "difficulty": "Medium",
+    "imageUrl": "https://takestwoeggs.com/wp-content/uploads/2021/07/Thai-Mango-Sticky-Rice-Takestwoeggs-Process-Final-sq.jpg",
+    "ingredients": "Sticky rice, coconut milk, sugar, salt, mango, sesame seeds",
+    "steps": "1. Soak rice.\n2. Steam rice.\n3. Cook coconut milk with sugar.\n4. Mix with rice.\n5. Slice mango.\n6. Serve together.",
+    "isFavorite": false
+  }
+]
